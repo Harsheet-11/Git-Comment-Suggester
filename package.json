@@ -1,0 +1,33 @@
+{
+  "name": "git-comment-suggest",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "gcs": "./bin/gcs.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+     "git",
+    "commit",
+    "merge",
+    "developer-tools",
+    "cli",
+    "productivity"
+  ],
+  "author": "AKIRA",
+  "license": "MIT",
+  "description": "",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "nodemon": "^3.1.14",
+    "simple-git": "^3.36.0"
+  },
+  "devDependencies": {
+    "eslint": "^10.2.1",
+    "jest": "^30.3.0"
+  }
+}

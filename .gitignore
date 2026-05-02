@@ -1,0 +1,5 @@
+temp/
+Proj Struc/
+node_modules/
+*.log
+package-lock.json

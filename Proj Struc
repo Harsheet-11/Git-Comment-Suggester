@@ -1,0 +1,84 @@
+git-comment-suggest/
+│
+├── 📁 bin/
+│   └── gcs.js                      ← The CLI entry point
+│
+├── 📁 src/
+│   │
+│   ├── 📁 git/
+│   │   ├── git-commands.js          ← Runs git commands, captures output
+│   │   ├── history-reader.js        ← Reads past commit messages
+│   │   └── hook-installer.js        ← Installs/removes git hooks
+│   │
+│   ├── 📁 analyzer/
+│   │   ├── diff-reader.js           ← Parses raw git diff output
+│   │   ├── file-classifier.js       ← Detects file types (JS, Python, CSS)
+│   │   └── change-categorizer.js   ← Decides: feat/fix/refactor/docs/chore
+│   │
+│   ├── 📁 security/
+│   │   ├── secret-scanner.js        ← Finds API keys, passwords, tokens
+│   │   ├── path-sanitizer.js        ← Removes revealing file paths
+│   │   └── content-filter.js        ← Final check before output
+│   │
+│   ├── 📁 generator/
+│   │   ├── comment-builder.js       ← Assembles the actual comment text
+│   │   ├── templates.js             ← Comment format definitions
+│   │   └── uniqueness-checker.js   ← Prevents duplicates/vague comments
+│   │
+│   ├── 📁 learning/
+│   │   ├── history-analyzer.js      ← Studies team's past comments
+│   │   ├── style-extractor.js       ← Extracts team's writing patterns
+│   │   └── model-builder.js         ← Builds the team style profile
+│   │
+│   ├── 📁 config/
+│   │   ├── defaults.js              ← Default settings
+│   │   └── user-config.js           ← Load .gcsrc config file
+│   │
+│   └── 📁 utils/
+│       ├── logger.js                ← Colored terminal logging
+│       └── validators.js            ← Input validation helpers
+│
+├── 📁 templates/
+│   ├── conventional.js              ← feat(scope): description
+│   ├── detailed.js                  ← Multi-line with bullets
+│   ├── minimal.js                   ← Shortest possible
+│   └── release.js                   ← Changelog-ready format
+│
+├── 📁 tests/
+│   ├── 📁 unit/
+│   │   ├── diff-reader.test.js
+│   │   ├── file-classifier.test.js
+│   │   ├── change-categorizer.test.js
+│   │   ├── secret-scanner.test.js
+│   │   ├── comment-builder.test.js
+│   │   └── uniqueness-checker.test.js
+│   │
+│   ├── 📁 integration/
+│   │   ├── full-pipeline.test.js
+│   │   └── cli.test.js
+│   │
+│   └── 📁 fixtures/
+│       ├── diffs/
+│       │   ├── small-bugfix.diff
+│       │   ├── large-feature.diff
+│       │   ├── with-api-key.diff
+│       │   ├── refactor.diff
+│       │   └── docs-only.diff
+│       └── histories/
+│           ├── good-team-history.txt
+│           ├── bad-team-history.txt
+│           └── mixed-team-history.txt
+│
+├── 📁 docs/
+│   ├── INSTALLATION.md
+│   ├── USAGE.md
+│   ├── SECURITY.md
+│   ├── CONTRIBUTING.md
+│   └── TEAM-SETUP.md
+│
+├── .gcsrc.example                   ← Example config file
+├── .gitignore
+├── .eslintrc.json
+├── package.json
+├── LICENSE
+└── README.md
